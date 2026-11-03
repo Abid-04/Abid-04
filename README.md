@@ -26,9 +26,6 @@ Software Engineering
 
 ---
 
-## 🛠️ Tech Stack
-
-## Tech Stack
 
 ## 💻 Tech Stack
 
@@ -38,7 +35,7 @@ Concepts: OOP, Parallel Programming, Threads
 
 ---
 
-📌 Featured Projects
+## 📌 Featured Projects
 
 Venom Run
 A Java Snake game featuring multiple difficulty levels, scoring, and locally saved high scores.
