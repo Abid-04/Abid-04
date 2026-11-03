@@ -16,13 +16,13 @@
 
 ## 😊 My main interests are:
 
-Artificial Intelligence
+-Artificial Intelligence
 
-Machine Learning
+-Machine Learning
 
-Backend Development
+-Backend Development
 
-Software Engineering
+-Software Engineering
 
 ---
 
@@ -37,16 +37,16 @@ Concepts: OOP, Parallel Programming, Threads
 
 ## 📌 Featured Projects
 
-#1-Venom Run
+1-Venom Run: 
 A Java Snake game featuring multiple difficulty levels, scoring, and locally saved high scores.
 
-#2-BrickBreaker
+2-BrickBreaker:
 A Java arcade game featuring paddle controls, ball physics, brick collisions, and high-score tracking.
 
-#3-PacMan Forest
+3-PacMan Forest:
 A Java forest exploration game with enemy AI, collectible rewards, collision detection, and camera movement.
 
-#4-TicTacToey
+4-TicTacToey:
 A classic Tic-Tac-Toe game developed with Java Swing.
 
 ---
