@@ -38,6 +38,22 @@ Concepts: OOP, Parallel Programming, Threads
 
 ---
 
+📌 Featured Projects
+
+Venom Run
+A Java Snake game featuring multiple difficulty levels, scoring, and locally saved high scores.
+
+BrickBreaker
+A Java arcade game featuring paddle controls, ball physics, brick collisions, and high-score tracking.
+
+PacMan Forest
+A Java forest exploration game with enemy AI, collectible rewards, collision detection, and camera movement.
+
+TicTacToey
+A classic Tic-Tac-Toe game developed with Java Swing.
+
+---
+
 ## 💡 I’m currently learning:
 
 REST APIs
