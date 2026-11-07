@@ -4,7 +4,7 @@
 
 🎓 Software Engineering student at the University of Europe for Applied Sciences (UE) Potsdam-Berlin
 
-💻 Passionate about Artificial Intelligence, Cybersecurity, and backend development
+💻 Passionate about Artificial Intelligence, ML , and backend development
 
 🚀 Currently learning REST APIs development, cloud technologies, and Javascript
 
