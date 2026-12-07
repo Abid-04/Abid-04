@@ -184,33 +184,6 @@ An interactive image classification application powered by a pretrained ResNet-1
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Abid-04&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abid-04&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9"/>
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Abid-04&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abid-04&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=c4b5fd&area=true&hide_border=true"/>
-</p>
-
-<!-- SNAKE ANIMATION -->
-<!-- Uncomment after the snake workflow runs successfully.
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Abid-04/Abid-04/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
--->
 
 ---
 
